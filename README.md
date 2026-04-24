@@ -1,7 +1,10 @@
 ### Frontend
 
-Angular
+- Angular
+- Typescript
 
 ### Backend
 
-Nest.js
+- Nest.js
+- Typeorm
+- Mysql
